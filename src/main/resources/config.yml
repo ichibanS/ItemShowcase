@@ -1,0 +1,41 @@
+# ItemShowcase config. Apply changes with /itemshowcase reload.
+# Texts and colors are in messages.yml (MiniMessage format).
+
+# What players type in chat. Matching ignores upper/lower case.
+# Turn a placeholder off with enabled: false, or limit it with its permission
+# (itemshowcase.use.item / .offhand / .inventory / .enderchest).
+placeholders:
+  item:
+    enabled: true
+    aliases: ["[item]", "[i]", "[hand]"]
+  offhand:
+    enabled: true
+    aliases: ["[offhand]"]
+  inventory:
+    enabled: true
+    aliases: ["[inv]", "[inventory]"]
+  enderchest:
+    enabled: true
+    aliases: ["[ender]", "[ec]", "[enderchest]"]
+
+limits:
+  # How many placeholders one message may contain. Extra ones stay as plain text.
+  max-per-message: 3
+  # Seconds a player waits between messages that show something. 0 turns it off.
+  # Bypass permission: itemshowcase.bypass.cooldown
+  cooldown-seconds: 3
+
+snapshots:
+  # Clicking a showcase opens a copy of the items as they were when the message
+  # was sent. How long that copy can still be opened:
+  expire-minutes: 10
+  # The oldest copies are dropped once this many are stored.
+  max-stored: 500
+
+menus:
+  # Clicking [item] opens a preview. Set to false to keep only the hover tooltip.
+  click-to-preview-item: true
+  # Clicking a shulker box or bundle inside a preview opens its contents.
+  peek-into-containers: true
+  # The glass around the items in preview menus. Any item id works.
+  filler: BLUE_STAINED_GLASS_PANE

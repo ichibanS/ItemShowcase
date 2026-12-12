@@ -1,0 +1,41 @@
+# ItemShowcase messages. Format: MiniMessage (https://docs.advntr.dev/minimessage/format.html)
+# <prefix> inserts the prefix below. Other tags are listed next to each message.
+
+prefix: "<#12a8ec><bold>ItemShowcase</bold></#12a8ec> <#3d5a73>›</#3d5a73> "
+
+chat:
+  # <name> item name (keeps custom names and rarity colors), <amount> the amount part below
+  item: "<#8ea7bd>[</#8ea7bd><amount><name><#8ea7bd>]</#8ea7bd>"
+  # <count> only shown when there is more than one
+  amount: "<white><count>× </white>"
+  # <player>
+  inventory: "<#12a8ec>[<player>'s inventory]</#12a8ec>"
+  enderchest: "<#b48cff>[<player>'s ender chest]</#b48cff>"
+  # hover text on [inv] and [ender]
+  click-to-view: "<#8ea7bd>Click to view</#8ea7bd>"
+
+menus:
+  # <player>, <name> (item name)
+  inventory-title: "<#0b3f6b><player>'s inventory"
+  enderchest-title: "<#0b3f6b><player>'s ender chest"
+  item-title: "<#0b3f6b><player>'s item"
+  container-title: "<#0b3f6b><name>"
+  # the head in the corner of the inventory view. <player>, <age> (like 2m)
+  info-name: "<#12a8ec><player>"
+  info-lore: "<#8ea7bd>Shown <white><age></white> ago"
+  back: "<#12a8ec>← Back"
+  peek-hint: "<#8ea7bd>Click to look inside"
+
+errors:
+  empty-hand: "<prefix><#ff7a7a>You aren't holding anything to show."
+  # <seconds>
+  cooldown: "<prefix><#8ea7bd>Wait <white><seconds>s</white> before showing something again."
+  expired: "<prefix><#8ea7bd>That showcase has expired."
+  players-only: "<prefix><#ff7a7a>Only players can open showcases."
+
+command:
+  reloaded: "<prefix><#7ee08a>Config and messages reloaded."
+  help:
+    - "<prefix><white>ItemShowcase <#8ea7bd>v<version></#8ea7bd>"
+    - "<#8ea7bd>Type <white>[item]</white>, <white>[offhand]</white>, <white>[inv]</white> or <white>[ender]</white> in chat."
+    - "<#8ea7bd><white>/itemshowcase reload</white> · reload the config and messages"

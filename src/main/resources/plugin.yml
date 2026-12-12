@@ -1,0 +1,38 @@
+name: ItemShowcase
+version: '${version}'
+main: me.ichiban.itemshowcase.ItemShowcase
+api-version: '1.21'
+author: Ichiban
+description: '${description}'
+
+# the /itemshowcase command isnt in here, its registered in the code with papers command api
+permissions:
+  itemshowcase.use.*:
+    description: Use every chat placeholder.
+    default: true
+    children:
+      itemshowcase.use.item: true
+      itemshowcase.use.offhand: true
+      itemshowcase.use.inventory: true
+      itemshowcase.use.enderchest: true
+  itemshowcase.use.item:
+    description: Show the item in your main hand with [item].
+    default: true
+  itemshowcase.use.offhand:
+    description: Show the item in your off hand with [offhand].
+    default: true
+  itemshowcase.use.inventory:
+    description: Show your inventory with [inv].
+    default: true
+  itemshowcase.use.enderchest:
+    description: Show your ender chest with [ender].
+    default: true
+  itemshowcase.view:
+    description: Click a showcase in chat to open it.
+    default: true
+  itemshowcase.bypass.cooldown:
+    description: Ignore the cooldown between showcases.
+    default: op
+  itemshowcase.reload:
+    description: Reload the config and messages.
+    default: op
